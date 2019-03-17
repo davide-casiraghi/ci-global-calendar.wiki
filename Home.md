@@ -4,10 +4,11 @@ Below you can find informations about download the source code on your computer 
 
 # How to install
 
-1) Send to Davide your SSH Public Key ([check Github tutorial on SSH](https://help.github.com/articles/checking-for-existing-ssh-keys/))
-2) Clone the git branch 
+1) Read [this article](https://stackoverflow.com/questions/4384776/how-do-i-contribute-to-others-code-in-github) about contributing to a GitHub project.
 
-3) Procede with the installation: 
+2) Fork the project
+
+3) Setup your local environment: 
     - **npm install**
     - **composer install**
     - **copy .env.example .env**
