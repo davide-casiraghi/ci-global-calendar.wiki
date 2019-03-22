@@ -19,6 +19,8 @@ Below you can find informations about download the source code on your computer 
     - create an apache virtual host with the same url you set in the APP_URL parameter in .env
     - **php artisan cache:clear**
 
+4) Do your edits and commit a pull request
+
 ## Developing tips
 - If you are adding or modifying CSS or JS files, run **npm run watch**. Every time you save, it will compress with Laravel Mix the css and js listed in **webpack.mix.js**.
 - If for security reasons you need to update an npm package:   
