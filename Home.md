@@ -30,10 +30,10 @@ Below you can find informations about download the source code on your computer 
     - run the tests
 
 ## Tests
-In order to keep the code mantainable and improvable on the long term by a pool of developers, most of the functionalities of the calendar are tested by a series of unit test and browser test.
+In order to keep the code maintainable and improvable on the long term by a pool of developers, most of the functionalities of the calendar are tested by a series of unit test and browser test.
 
 Unit tests and browser tests are implemented using **PHPUnit** and **Laravel Dusk**.  
-Before merge on the branch master please check the testsrunning in the project root folder:
+Before creating the pull request please check the tests running in the project root folder:
 - **./vendor/bin/phpunit**
 - **php artisan dusk**
 
@@ -47,16 +47,16 @@ Before running the tests you need to create another database that is used to cre
   - DB_CONNECTION=testing  
   - DB_DATABASE=CIGC-local-test
 - create a copy of .env.testing and name it .env.dusk.local  (used by laravel dusk)
-- in **composer.json** remove temporary "laravel/dusk" from "dont-discover", run **composer update** and add "laravel/dusk" again in "dont-discover", this because laravel/dusk should not be insalled on the production and testing environments.
+- in **composer.json** remove temporary "laravel/dusk" from "dont-discover", run **composer update** and add "laravel/dusk" again in "dont-discover", this because laravel/dusk should not be installed on the production and testing environments.
 
 ### Testing environment 
 
 It's also available for the developers a testing environment, parallel to the production environment where is possible to test fixes and releases before roll them out on the production environment.  
-This environment show the content of the branch **testing** that is almost aligned to the branch master and is reachable at this URL: 
+This environment show the content of the branch **testing** that is almost aligned to the branch master and is reachable at this URL: [http://www.testing.ciglobalcalendar.net](http://www.testing.ciglobalcalendar.net)
 
 ### Production environment
 
-The production environment show the content of the branch **master** and is reachable at this URL: 
+The production environment show the content of the branch **master** and is reachable at this URL: [https://www.ciglobalcalendar.net](https://www.ciglobalcalendar.net)
 
 Before deploying the branch master, compress with Laravel Mix the css and js listed in **webpack.mix.js** running:   
 **npm run production**
