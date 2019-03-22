@@ -4,7 +4,7 @@ Below you can find informations about download the source code on your computer 
 
 # How to Contribute to the Ci Global Calendar project
 
-1) If you are not yet confident with Github you can follow this [great Github tutorial](https://guides.github.com/activities/hello-world/).  You can find some more info about contributing to a GitHub project in [this question](https://stackoverflow.com/questions/4384776/how-do-i-contribute-to-others-code-in-github) on StackOverflow. 
+1) If you are not yet confident with Github you can follow this [great Github tutorial](https://guides.github.com/activities/hello-world/).  You can find some more info about contributing to a GitHub project in [this question](https://stackoverflow.com/questions/4384776/how-do-i-contribute-to-others-code-in-github) on StackOverflow or in [this tutorial.](https://www.pontikis.net/blog/how-to-collaborate-on-github-open-source-projects)
 
 2) Fork the project
 
