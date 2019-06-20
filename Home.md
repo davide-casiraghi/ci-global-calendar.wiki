@@ -30,6 +30,7 @@ If you are using **Docker** for web development, to start just run: ```docker-co
     - run **npm install**
     - run **npm run dev**
     - run the tests
+- **Laravel cache** can be source of many problems. To clean it run in console: ```php artisan config:clear```
 
 ## Tests
 In order to keep the code maintainable and improvable on the long term by a pool of developers, most of the functionalities of the calendar are tested by a series of unit test and browser test.
