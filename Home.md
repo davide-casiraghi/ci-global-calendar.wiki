@@ -23,6 +23,12 @@ Below you can find informations about download the source code on your computer 
 
 If you are using **Docker** for web development, to start just run: ```docker-compose up```
 
+## Event package
+The most of the functionalities related to events are provided by the Laravel Event Calendar package.
+Collecting them in a composer package allow a better maintainability.
+If you want to fix or improve this functionalities you are welcome to contribute to this package.
+https://github.com/davide-casiraghi/laravel-events-calendar
+
 ## Developing tips
 - If you are adding or modifying CSS or JS files, run **npm run watch**. Every time you save, it will compress with Laravel Mix the css and js listed in **webpack.mix.js**.
 - If for security reasons you need to update an npm package:   
