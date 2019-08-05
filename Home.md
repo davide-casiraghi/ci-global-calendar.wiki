@@ -51,7 +51,7 @@ Before creating the pull request please check the tests running in the project r
 **How to setup the local test environment**
 Before running the tests you need to create another database that is used to create dummy datas by the test functions.
 - create on your local machine a database called **CIGC-local-test**
-- **php artisan migrate --database=testing**
+- ```php artisan migrate --database=testing```
 - create a file .env.testing in the root folder copying .env  (used by phpunit)
   - DB_CONNECTION=testing  
   - DB_DATABASE=CIGC-local-test
