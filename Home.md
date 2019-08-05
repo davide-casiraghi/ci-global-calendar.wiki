@@ -43,8 +43,8 @@ In order to keep the code maintainable and improvable on the long term by a pool
 
 Unit tests and browser tests are implemented using **PHPUnit** and **Laravel Dusk**.  
 Before creating the pull request please check the tests running in the project root folder:
-- **./vendor/bin/phpunit**
-- **php artisan dusk**
+- ```./vendor/bin/phpunit```
+- ```php artisan dusk```
 
 ### Testing locally
 
