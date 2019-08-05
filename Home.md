@@ -9,15 +9,15 @@ Below you can find informations about download the source code on your computer 
 2) Fork the project
 
 3) Setup your local environment: 
-    - **npm install**
-    - **composer install**
-    - **copy .env.example .env**
-    - **php artisan key:generate**
+    - ```npm install```
+    - ```composer install```
+    - ```copy .env.example .env```
+    - ```php artisan key:generate```
     - create on your local machine a database called **CIGC-local**
     - go to your .env file and set yours DB_USERNAME and DB_PASSWORD 
     - import the database file in your mysql database (ask to Davide the most updated vesion)
     - create an apache virtual host with the same url you set in the APP_URL parameter in .env
-    - **php artisan cache:clear**
+    - ```php artisan cache:clear```
 
 4) Do your edits and commit a pull request
 
@@ -32,8 +32,8 @@ https://github.com/davide-casiraghi/laravel-events-calendar
 - If you are adding or modifying CSS or JS files, run **npm run watch**. Every time you save, it will compress with Laravel Mix the css and js listed in **webpack.mix.js**.
 - If for security reasons you need to update an npm package:   
     - update the specific package or dependency version in **package-lock.json**
-    - run **npm install**
-    - run **npm run dev**
+    - run ```npm install```
+    - run ```npm run dev```
     - run the tests
 - **Laravel cache** can be the source of many problems. To clean it run in console:   
 ```php artisan config:clear```
