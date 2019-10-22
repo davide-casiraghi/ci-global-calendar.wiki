@@ -33,7 +33,7 @@ To update the event package on the ci-global-calendar project:
 1) ```composer update```
 2) ```php artisan vendor:publish --force``` (you need this in case the views has been updated)
 3) delete the migrations that has been created from the previous command. Leave just the one called **2018_12_17_103732_create_all_database_tables.php**
-4) in the **resources/views** folder substitute all the occurrences of this string **@extends('laravel-events-calendar::layout')** with this one **@extends('layouts.app')**
+4) in the **resources/views/vendor/laravel-events-calendar** folder substitute all the occurrences of this string **@extends('laravel-events-calendar::layout')** with this one **@extends('layouts.app')**
 
 ## Developing tips
 - If you are adding or modifying CSS or JS files, run **npm run watch**. Every time you save, it will compress with Laravel Mix the css and js listed in **webpack.mix.js**.
