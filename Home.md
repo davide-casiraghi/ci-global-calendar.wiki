@@ -28,6 +28,13 @@ The most of the functionalities related to events are provided by the Laravel Ev
 If you want to fix or improve this functionalities you are welcome to contribute to this package.  
 https://github.com/davide-casiraghi/laravel-events-calendar
 
+### Update the event package
+To update the event package on the ci-global-calendar project:
+- ```composer update```
+- ```php artisan vendor:publish --force``` (you need this in case the views has been updated)
+- delete the migrations that has been created from the previous command. Leave just the one called **2018_12_17_103732_create_all_database_tables.php**
+- in the **resources/views** folder substitute all the occurrences of this string **@extends('laravel-events-calendar::layout')** with this one **@extends('layouts.app')**
+
 ## Developing tips
 - If you are adding or modifying CSS or JS files, run **npm run watch**. Every time you save, it will compress with Laravel Mix the css and js listed in **webpack.mix.js**.
 - If for security reasons you need to update an npm package:   
